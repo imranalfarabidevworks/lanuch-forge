@@ -43,7 +43,7 @@ export function Register() {
     const { error } = await signUp(email, password, fullName.trim())
     setLoading(false)
     if (error) {
-      // If it's the "check your email" message, treat as info and route to login
+      
       if (error.includes('Check your email')) {
         setInfo(error)
         setTimeout(() => navigate('/login', { replace: true }), 2000)

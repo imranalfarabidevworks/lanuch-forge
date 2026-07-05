@@ -40,7 +40,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     const { data: sub } = supabase.auth.onAuthStateChange((event, session) => {
       if (!active) return
-      // Wrap async work to avoid deadlock inside the synchronous callback
+   
       ;(async () => {
         if (event === 'SIGNED_OUT') {
           setState({ user: null, session: null, loading: false })
@@ -64,8 +64,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         options: { data: { full_name: fullName ?? '' } },
       })
       if (error) return { error: translateError(error.message) }
-      // If email confirmation is disabled, a session is returned immediately.
-      // If enabled, data.user exists but session is null and the user must confirm.
+     
       if (data.user && !data.session) {
         return { error: 'Check your email to confirm your account, then sign in.' }
       }
@@ -112,7 +111,7 @@ function translateError(msg: string): string {
   return msg
 }
 
-// eslint-disable-next-line react-refresh/only-export-components
+
 export function useAuth() {
   const ctx = useContext(AuthContext)
   if (!ctx) throw new Error('useAuth must be used within AuthProvider')

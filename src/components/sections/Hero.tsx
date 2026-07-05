@@ -18,7 +18,6 @@ export function Hero() {
 
   return (
     <section className="relative overflow-hidden pt-28 sm:pt-36">
-      <div className="absolute inset-0 -z-10 grid-bg opacity-40 mask-fade-b" />
       <div className="absolute inset-x-0 top-0 -z-10 h-[600px] bg-radial-fade" />
 
       <div className="container-page">

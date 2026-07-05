@@ -95,7 +95,7 @@ export function WaitlistForm() {
             type="text"
             value={fullName}
             onChange={(e) => setFullName(e.target.value)}
-            placeholder="Ada Lovelace"
+            placeholder="Enter Your Name"
             className="input"
             autoComplete="name"
           />

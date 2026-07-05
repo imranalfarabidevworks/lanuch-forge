@@ -97,7 +97,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-ink-800 pt-8 sm:flex-row sm:items-center">
           <p className="text-xs text-ink-500">
-            &copy; {new Date().getFullYear()} LaunchForge AI, Inc. All rights reserved.
+            &copy; {new Date().getFullYear()} LaunchForge AI, Inc. All rights reserved.Developed By Imran AL Farabi
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-ink-500">
             <Link to="/#" className="hover:text-ink-200">Privacy</Link>

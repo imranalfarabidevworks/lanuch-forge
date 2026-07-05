@@ -3,10 +3,10 @@ import { ContactForm } from '../forms/ContactForm'
 import { Mail, MessageSquare, Calendar, Building2 } from 'lucide-react'
 
 const channels = [
-  { icon: Mail, label: 'Email', value: 'hello@launchforge.ai', href: 'mailto:hello@launchforge.ai' },
+  { icon: Mail, label: 'Email', value: 'launchforge@ai.com', href: 'mailto:launchforge@ai.com' },
   { icon: MessageSquare, label: 'Live chat', value: 'Mon–Fri, 9am–6pm ET', href: '#' },
   { icon: Calendar, label: 'Book a demo', value: '30 min with our team', href: '#' },
-  { icon: Building2, label: 'Enterprise', value: 'enterprise@launchforge.ai', href: 'mailto:enterprise@launchforge.ai' },
+  { icon: Building2, label: 'Enterprise', value: 'enterprise@launchforge.ai', href: 'mailto:launchforge@ai.com' },
 ]
 
 export function Contact() {

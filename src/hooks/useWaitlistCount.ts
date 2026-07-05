@@ -14,7 +14,7 @@ export function useWaitlistCount() {
           .select('*', { count: 'exact', head: true })
         if (!active) return
         if (error) {
-          // Fallback to a baseline number if RLS or network blocks the count
+        
           setCount(2847)
         } else {
           setCount((count ?? 0) + 2847)

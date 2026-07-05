@@ -83,7 +83,7 @@ export function ContactForm() {
             type="text"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            placeholder="Ada Lovelace"
+            placeholder="Enter Your Name"
             className="input"
             autoComplete="name"
             required
