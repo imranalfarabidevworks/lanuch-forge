@@ -150,22 +150,22 @@ function HeroBuilderMock() {
     <div className="relative">
       <div className="absolute -inset-4 -z-10 rounded-3xl bg-gradient-to-br from-brand-500/20 via-transparent to-accent-500/20 blur-2xl" />
       <div className="card overflow-hidden p-0 shadow-card">
-        <div className="flex items-center justify-between border-b border-ink-800 bg-ink-900/80 px-4 py-3">
-          <div className="flex items-center gap-2">
+        <div className="flex items-center justify-between gap-2 border-b border-ink-800 bg-ink-900/80 px-4 py-3">
+          <div className="flex shrink-0 items-center gap-2">
             <span className="h-3 w-3 rounded-full bg-red-500/70" />
             <span className="h-3 w-3 rounded-full bg-gold-500/70" />
             <span className="h-3 w-3 rounded-full bg-brand-500/70" />
           </div>
-          <div className="flex items-center gap-2 rounded-md bg-ink-800/80 px-3 py-1 text-xs text-ink-400">
-            <span className="h-1.5 w-1.5 rounded-full bg-brand-400 animate-pulse-soft" />
-            launchforge.ai/builder
+          <div className="flex min-w-0 flex-1 items-center justify-center gap-2 truncate rounded-md bg-ink-800/80 px-3 py-1 text-xs text-ink-400 sm:flex-none">
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-brand-400 animate-pulse-soft" />
+            <span className="truncate">launchforge.ai/builder</span>
           </div>
-          <div className="flex items-center gap-1.5">
+          <div className="flex shrink-0 items-center gap-1.5">
             <span className="badge-brand text-[10px]">Live</span>
           </div>
         </div>
 
-        <div className="grid grid-cols-[180px_1fr]">
+        <div className="grid grid-cols-1 sm:grid-cols-[180px_1fr]">
           <div className="hidden border-r border-ink-800 bg-ink-900/60 p-3 sm:block">
             <div className="text-[10px] font-semibold uppercase tracking-wider text-ink-500">Layers</div>
             <div className="mt-2 space-y-1">
